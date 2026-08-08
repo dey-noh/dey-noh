@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**dey-noh/dey-noh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there🙋‍♂️, I'm Mulwa Dennis
 
-Here are some ideas to get you started:
+I'm an Embedded Systems Engineer based in Kenya. I mostly work on embedded firmware, PCB design, and digital electronics, with a focus on building practical systems from the ground up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+- STM32 firmware development
+- PCB design and hardware development
+- Embedded electronics projects
+- Exploring RF and digital systems
+
+### Tools I use
+- Languages: C, C++, Python
+- MCUs: STM32, ESP32
+- PCB: KiCad
+- CAD: SOLIDWORKS
+- Simulation: LTspice
+- Development:STM32CubeIDE, Git, Linux
+
+###  Reach me
+- LinkedIn:www.linkedin.com/in/mulwa-dennis-5b1118242
+- Email: mulwadennis32@gmail.com
